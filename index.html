@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#091321">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="SafeRoute">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <title>SafeRoute VPN</title>
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div class="brandmark">⬡</div>
+      <div><div class="brand">SafeRoute</div><div class="subbrand">VPN PROJECT</div></div>
+      <button class="info" id="infoBtn" aria-label="Информация">i</button>
+    </header>
+
+    <section class="hero">
+      <div class="orb" id="orb"><div class="shield" id="shield">◆</div></div>
+      <div class="status" id="status">Вы не подключены</div>
+      <div class="hint" id="hint">Выберите локацию и запустите демонстрацию</div>
+      <div class="pill"><span class="dot" id="dot"></span><span id="statusSmall">Соединение отсутствует</span></div>
+    </section>
+
+    <section class="server-section">
+      <div class="section-label">ЛОКАЦИЯ СЕРВЕРА</div>
+      <label class="server-select">
+        <span class="globe">◎</span>
+        <span class="server-copy"><strong id="serverName">Германия</strong><small id="serverCity">Франкфурт</small></span>
+        <select id="server" aria-label="Выбрать сервер">
+          <option value="Germany|Германия|Франкфурт">Германия · Франкфурт</option>
+          <option value="Netherlands|Нидерланды|Амстердам">Нидерланды · Амстердам</option>
+          <option value="Finland|Финляндия|Хельсинки">Финляндия · Хельсинки</option>
+          <option value="Poland|Польша|Варшава">Польша · Варшава</option>
+        </select>
+        <span class="chevron">⌄</span>
+      </label>
+    </section>
+
+    <button class="connect" id="connectBtn"><span id="buttonIcon">▣</span><span id="buttonText">Подключить</span></button>
+
+    <section class="details">
+      <div class="detail"><span>ПРОТОКОЛ</span><b>WireGuard*</b></div>
+      <div class="detail"><span>РЕЖИМ</span><b>Демонстрация</b></div>
+    </section>
+
+    <footer>Учебный прототип · Не передаёт интернет-трафик через VPN</footer>
+  </main>
+
+  <dialog id="infoDialog">
+    <div class="dialog-icon">ⓘ</div>
+    <h2>О SafeRoute VPN</h2>
+    <p>SafeRoute — учебный прототип интерфейса VPN-сервиса для индивидуального итогового проекта.</p>
+    <p>Кнопка подключения демонстрирует изменение состояния приложения. Реальный VPN-туннель не создаётся, а интернет-трафик устройства не перенаправляется.</p>
+    <p>Для полноценного VPN нужны сервер, безопасное управление ключами, конфигурация WireGuard и системная интеграция.</p>
+    <button id="closeDialog">Понятно</button>
+  </dialog>
+  <script src="app.js"></script>
+</body>
+</html>

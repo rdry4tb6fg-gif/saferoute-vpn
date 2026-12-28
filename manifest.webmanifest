@@ -1,0 +1,10 @@
+{
+  "name": "SafeRoute VPN — учебный проект",
+  "short_name": "SafeRoute",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#091321",
+  "theme_color": "#091321",
+  "description": "Демонстрационный интерфейс VPN-сервиса для школьного проекта",
+  "icons": []
+}
